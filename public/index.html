@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>KIV</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/style.css"
+    >
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+        KIV
+    </div>
+
+    <div class="search">
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Buscar canales o streams..."
+        >
+
+        <button id="searchButton">
+            Buscar
+        </button>
+
+    </div>
+
+    <button
+        class="profile-button"
+        id="profileButton"
+    >
+        ◉
+    </button>
+
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="live-label">
+                ● LIVE
+            </span>
+
+            <h1>
+                Bienvenido a KIV
+            </h1>
+
+            <p>
+                Streaming en vivo. Simple, rápido y elegante.
+            </p>
+
+            <button
+                class="primary-button"
+                id="startButton"
+            >
+                Explorar streams
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                Streams en vivo
+            </h2>
+
+            <span>
+                0 canales
+            </span>
+
+        </div>
+
+
+        <div
+            class="stream-grid"
+            id="streamGrid"
+        >
+
+            <div class="empty">
+
+                <div class="empty-icon">
+                    ◉
+                </div>
+
+                <h3>
+                    No hay streams todavía
+                </h3>
+
+                <p>
+                    Cuando alguien empiece a transmitir,
+                    aparecerá aquí.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div>
+        KIV
+    </div>
+
+    <div>
+        Streaming platform
+    </div>
+
+</footer>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/app.js"></script>
+
+</body>
+
+          </html>
