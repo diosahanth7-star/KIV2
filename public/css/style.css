@@ -1,0 +1,355 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --black: #050505;
+    --dark: #0b0b0b;
+    --panel: #111111;
+    --panel2: #171717;
+    --border: #292929;
+    --white: #ffffff;
+    --gray: #999999;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--black);
+    color: var(--white);
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 0 28px;
+
+    background: rgba(5,5,5,.96);
+
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.search {
+    flex: 1;
+
+    max-width: 650px;
+
+    margin: auto;
+
+    display: flex;
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.search input {
+    flex: 1;
+
+    min-width: 0;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    padding: 13px 16px;
+
+    font-size: 14px;
+}
+
+.search button {
+    border: none;
+
+    border-left: 1px solid var(--border);
+
+    background: var(--panel2);
+
+    color: white;
+
+    padding: 0 20px;
+
+    cursor: pointer;
+}
+
+.search button:hover {
+    background: #222;
+}
+
+.profile-button {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--border);
+
+    background: var(--panel);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 430px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 50px 7%;
+
+    background:
+        radial-gradient(
+            circle at 70% 30%,
+            #252525 0,
+            #111 30%,
+            #050505 70%
+        );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.live-label {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 78px);
+
+    line-height: .95;
+
+    letter-spacing: -4px;
+
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: var(--gray);
+
+    font-size: 18px;
+
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    background: white;
+
+    color: black;
+
+    border: none;
+
+    padding: 14px 24px;
+
+    border-radius: 7px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background: #ddd;
+}
+
+
+/* =========================
+   SECTION
+========================= */
+
+.section {
+    padding: 45px 7%;
+}
+
+.section-title {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    font-size: 25px;
+}
+
+.section-title span {
+    color: var(--gray);
+
+    font-size: 13px;
+}
+
+.stream-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(260px, 1fr));
+
+    gap: 20px;
+}
+
+.empty {
+    grid-column: 1 / -1;
+
+    min-height: 250px;
+
+    border: 1px dashed #303030;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #090909;
+}
+
+.empty-icon {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+    opacity: .6;
+}
+
+.empty h3 {
+    margin-bottom: 8px;
+}
+
+.empty p {
+    color: var(--gray);
+
+    max-width: 400px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    border-top: 1px solid var(--border);
+
+    padding: 30px 7%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .topbar {
+        padding: 0 15px;
+
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .search {
+        max-width: none;
+    }
+
+    .search button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 360px;
+
+        padding: 40px 22px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 30px 18px;
+    }
+
+    .stream-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 25px 18px;
+    }
+  }
