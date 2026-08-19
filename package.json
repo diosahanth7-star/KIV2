@@ -1,0 +1,15 @@
+{
+  "name": "kiv",
+  "version": "1.0.0",
+  "description": "KIV - plataforma de streaming en vivo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1",
+    "node-media-server": "^2.7.0"
+  }
+}
